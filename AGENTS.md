@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Prototype architecture
+- Use TanStack file routes and the existing Start bootstrap; the host requires this router even when imported briefs request another router.
+- Keep prototype data in local mocks and shared vertical labels/modules in one configuration with a context hook; this enables live sector switching without a backend.
+- Use small custom React UI controls and semantic tokens in the global Tailwind v4 stylesheet; this keeps the visual prototype independent of component libraries.

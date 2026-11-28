@@ -10,33 +10,167 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AgendaRouteImport } from './routes/agenda'
+import { Route as AjudaRouteImport } from './routes/ajuda'
+import { Route as AjustesRouteImport } from './routes/ajustes'
+import { Route as AtendenteIaRouteImport } from './routes/atendente-ia'
+import { Route as ClientesRouteImport } from './routes/clientes'
+import { Route as FinanceiroRouteImport } from './routes/financeiro'
+import { Route as IntegracoesRouteImport } from './routes/integracoes'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as MensagensRouteImport } from './routes/mensagens'
+import { Route as VendasRouteImport } from './routes/vendas'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AgendaRoute = AgendaRouteImport.update({
+  id: '/agenda',
+  path: '/agenda',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AjudaRoute = AjudaRouteImport.update({
+  id: '/ajuda',
+  path: '/ajuda',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AjustesRoute = AjustesRouteImport.update({
+  id: '/ajustes',
+  path: '/ajustes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AtendenteIaRoute = AtendenteIaRouteImport.update({
+  id: '/atendente-ia',
+  path: '/atendente-ia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClientesRoute = ClientesRouteImport.update({
+  id: '/clientes',
+  path: '/clientes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FinanceiroRoute = FinanceiroRouteImport.update({
+  id: '/financeiro',
+  path: '/financeiro',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IntegracoesRoute = IntegracoesRouteImport.update({
+  id: '/integracoes',
+  path: '/integracoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MensagensRoute = MensagensRouteImport.update({
+  id: '/mensagens',
+  path: '/mensagens',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VendasRoute = VendasRouteImport.update({
+  id: '/vendas',
+  path: '/vendas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/agenda': typeof AgendaRoute
+  '/ajuda': typeof AjudaRoute
+  '/ajustes': typeof AjustesRoute
+  '/atendente-ia': typeof AtendenteIaRoute
+  '/clientes': typeof ClientesRoute
+  '/financeiro': typeof FinanceiroRoute
+  '/integracoes': typeof IntegracoesRoute
+  '/login': typeof LoginRoute
+  '/mensagens': typeof MensagensRoute
+  '/vendas': typeof VendasRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/agenda': typeof AgendaRoute
+  '/ajuda': typeof AjudaRoute
+  '/ajustes': typeof AjustesRoute
+  '/atendente-ia': typeof AtendenteIaRoute
+  '/clientes': typeof ClientesRoute
+  '/financeiro': typeof FinanceiroRoute
+  '/integracoes': typeof IntegracoesRoute
+  '/login': typeof LoginRoute
+  '/mensagens': typeof MensagensRoute
+  '/vendas': typeof VendasRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/agenda': typeof AgendaRoute
+  '/ajuda': typeof AjudaRoute
+  '/ajustes': typeof AjustesRoute
+  '/atendente-ia': typeof AtendenteIaRoute
+  '/clientes': typeof ClientesRoute
+  '/financeiro': typeof FinanceiroRoute
+  '/integracoes': typeof IntegracoesRoute
+  '/login': typeof LoginRoute
+  '/mensagens': typeof MensagensRoute
+  '/vendas': typeof VendasRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/agenda'
+    | '/ajuda'
+    | '/ajustes'
+    | '/atendente-ia'
+    | '/clientes'
+    | '/financeiro'
+    | '/integracoes'
+    | '/login'
+    | '/mensagens'
+    | '/vendas'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/agenda'
+    | '/ajuda'
+    | '/ajustes'
+    | '/atendente-ia'
+    | '/clientes'
+    | '/financeiro'
+    | '/integracoes'
+    | '/login'
+    | '/mensagens'
+    | '/vendas'
+  id:
+    | '__root__'
+    | '/'
+    | '/agenda'
+    | '/ajuda'
+    | '/ajustes'
+    | '/atendente-ia'
+    | '/clientes'
+    | '/financeiro'
+    | '/integracoes'
+    | '/login'
+    | '/mensagens'
+    | '/vendas'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AgendaRoute: typeof AgendaRoute
+  AjudaRoute: typeof AjudaRoute
+  AjustesRoute: typeof AjustesRoute
+  AtendenteIaRoute: typeof AtendenteIaRoute
+  ClientesRoute: typeof ClientesRoute
+  FinanceiroRoute: typeof FinanceiroRoute
+  IntegracoesRoute: typeof IntegracoesRoute
+  LoginRoute: typeof LoginRoute
+  MensagensRoute: typeof MensagensRoute
+  VendasRoute: typeof VendasRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +182,91 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/agenda': {
+      id: '/agenda'
+      path: '/agenda'
+      fullPath: '/agenda'
+      preLoaderRoute: typeof AgendaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ajuda': {
+      id: '/ajuda'
+      path: '/ajuda'
+      fullPath: '/ajuda'
+      preLoaderRoute: typeof AjudaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ajustes': {
+      id: '/ajustes'
+      path: '/ajustes'
+      fullPath: '/ajustes'
+      preLoaderRoute: typeof AjustesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/atendente-ia': {
+      id: '/atendente-ia'
+      path: '/atendente-ia'
+      fullPath: '/atendente-ia'
+      preLoaderRoute: typeof AtendenteIaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clientes': {
+      id: '/clientes'
+      path: '/clientes'
+      fullPath: '/clientes'
+      preLoaderRoute: typeof ClientesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/financeiro': {
+      id: '/financeiro'
+      path: '/financeiro'
+      fullPath: '/financeiro'
+      preLoaderRoute: typeof FinanceiroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/integracoes': {
+      id: '/integracoes'
+      path: '/integracoes'
+      fullPath: '/integracoes'
+      preLoaderRoute: typeof IntegracoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mensagens': {
+      id: '/mensagens'
+      path: '/mensagens'
+      fullPath: '/mensagens'
+      preLoaderRoute: typeof MensagensRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vendas': {
+      id: '/vendas'
+      path: '/vendas'
+      fullPath: '/vendas'
+      preLoaderRoute: typeof VendasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AgendaRoute: AgendaRoute,
+  AjudaRoute: AjudaRoute,
+  AjustesRoute: AjustesRoute,
+  AtendenteIaRoute: AtendenteIaRoute,
+  ClientesRoute: ClientesRoute,
+  FinanceiroRoute: FinanceiroRoute,
+  IntegracoesRoute: IntegracoesRoute,
+  LoginRoute: LoginRoute,
+  MensagensRoute: MensagensRoute,
+  VendasRoute: VendasRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

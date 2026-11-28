@@ -1,0 +1,4 @@
+- [x] Create visual system, vertical configuration, mock data and shared controls.
+- [x] Create dashboard tabs, login and navigation placeholders.
+- [x] Create interactive agenda and bakery orders view.
+- [x] Verify navigation and agenda, then deliver source ZIP.

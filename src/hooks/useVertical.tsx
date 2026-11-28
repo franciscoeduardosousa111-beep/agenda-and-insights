@@ -1,0 +1,13 @@
+import { createContext, useContext, useState, type ReactNode } from 'react';
+import { verticals, type VerticalKey, type Labels } from '@/config/verticals';
+const Context = createContext<{ key: VerticalKey; setKey: (key: VerticalKey) => void } | null>(null);
+export function VerticalProvider({ children }: { children: ReactNode }) {
+  const [key, setKey] = useState<VerticalKey>('odontologia');
+  return <Context.Provider value={{ key, setKey }}>{children}</Context.Provider>;
+}
+export function useVertical() {
+  const context = useContext(Context);
+  if (!context) throw new Error('VerticalProvider ausente');
+  const config = verticals[context.key];
+  return { ...context, config, t: (label: keyof Labels) => config.labels[label] };
+}
