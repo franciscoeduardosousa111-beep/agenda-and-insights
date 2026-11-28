@@ -2,3 +2,5 @@
 - [x] Create dashboard tabs, login and navigation placeholders.
 - [x] Create interactive agenda and bakery orders view.
 - [x] Verify navigation and agenda, then deliver source ZIP.
+- [x] Blend the new light reference with the Nexo visual style, keeping a dark sidebar.
+- [x] Verify updated dashboard, agenda and mobile layouts.
