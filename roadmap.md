@@ -4,3 +4,5 @@
 - [x] Verify navigation and agenda, then deliver source ZIP.
 - [x] Blend the new light reference with the Nexo visual style, keeping a dark sidebar.
 - [x] Verify updated dashboard, agenda and mobile layouts.
+- [x] Refine rounded panels and navigation using the latest references and a new sales-oriented palette.
+- [x] Verify the revised visual design and existing interactions.
