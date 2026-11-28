@@ -6,3 +6,7 @@
 - [x] Verify updated dashboard, agenda and mobile layouts.
 - [x] Refine rounded panels and navigation using the latest references and a new sales-oriented palette.
 - [x] Verify the revised visual design and existing interactions.
+- [ ] Extend vertical config and mock data for clients, region maps, and sales funnels.
+- [ ] Build Clients list, Client detail tabs, and RegionMap variants.
+- [ ] Build Sales Kanban with native HTML drag-and-drop and funnel switching.
+- [ ] Verify build, tests, and UI flows, then deliver parte-2-clientes-vendas.zip.
